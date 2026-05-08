@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Portfólio TI</title>
+    <link rel="stylesheet" href="styleindex.css">
+</head>
+<body>
+
+    <!-- Fundo com imagem -->
+    <div class="background"></div>
+
+    <!-- Camada escura -->
+    <div class="overlay"></div>
+
+    <div class="login-container">
+        <form class="login-box">
+
+            <div class="title">
+                <h1>Bem-vindo</h1>
+                <p>Realize o login:</p>
+            </div>
+
+            <input type="text" placeholder="Usuário" id="username" required>
+
+            <input type="password" placeholder="Senha" id="password" required>
+
+            <button type="button" onclick="login()">
+                Entrar
+            </button>
+
+            <p class="error" id="msgerror">
+                Usuário ou senha incorretos
+            </p>
+
+        </form>
+    </div>
+
+<script src="login.js"></script>
+</body>
+</html>

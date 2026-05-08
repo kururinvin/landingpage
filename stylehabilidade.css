@@ -1,0 +1,463 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    width: 100%;
+    min-height: 100vh;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    padding: 25px;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+        90deg,
+        #040008,
+        #1b0933,
+        #6d35a7,
+        #a855f7
+    );
+}
+
+/* CÍRCULOS */
+.bg-circle{
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(120px);
+
+    opacity: 0.35;
+
+    z-index: 0;
+}
+
+.one{
+    width: 350px;
+    height: 350px;
+
+    background: #7b2ff7;
+
+    top: -100px;
+    right: -80px;
+}
+
+.two{
+    width: 300px;
+    height: 300px;
+
+    background: #4b0082;
+
+    bottom: -120px;
+    left: -100px;
+}
+
+/* CONTAINER */
+.container{
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+
+    min-height: 520px;
+
+    border: 3px solid rgba(255,255,255,0.8);
+
+    border-radius: 28px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 40px;
+
+    padding: 40px;
+
+    backdrop-filter: blur(10px);
+
+    background: rgba(255,255,255,0.03);
+
+    box-shadow:
+        0 0 25px rgba(0,0,0,0.4);
+}
+
+/* CONTEÚDO */
+.content{
+    width: 100%;
+    max-width: 620px;
+
+    min-height: 440px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+/* TÍTULO */
+.content h1{
+    color: white;
+
+    font-size: 5rem;
+
+    line-height: 82px;
+
+    font-weight: 800;
+}
+
+/* CARGO */
+.cargo{
+    width: 100%;
+
+    padding: 20px;
+
+    border: 3px solid rgba(255,255,255,0.8);
+
+    border-radius: 15px;
+
+    color: #d5b3ff;
+
+    font-size: 1.2rem;
+
+    line-height: 1.8;
+
+    font-weight: 600;
+
+    background: rgba(255,255,255,0.03);
+
+    word-break: break-word;
+}
+
+/* NAV */
+nav{
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+}
+
+nav a{
+    color: rgba(255,255,255,0.9);
+
+    text-decoration: underline;
+
+    font-size: 1.5rem;
+
+    font-weight: 300;
+
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #c084fc;
+
+    transform: translateY(-2px);
+}
+
+/* FOTO */
+.image-area{
+    width: 400px;
+    height: 440px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    flex-shrink: 0;
+}
+
+.image-area img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+/* FOOTER */
+footer{
+    position: absolute;
+
+    left: 45px;
+    bottom: 30px;
+
+    color: white;
+
+    z-index: 2;
+}
+
+footer p{
+    font-size: 1.2rem;
+
+    font-weight: 300;
+}
+
+footer strong{
+    font-size: 1.4rem;
+
+    word-break: break-word;
+}
+
+footer button{
+    margin-top: 18px;
+
+    display: block;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        90deg,
+        #7b2ff7,
+        #b517ff
+    );
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+footer button:hover{
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 15px rgba(181, 23, 255, 0.6);
+}
+
+/* ========================= */
+/* TABLETS */
+/* ========================= */
+
+@media(max-width: 1000px){
+
+    body{
+        padding: 20px;
+
+        align-items: flex-start;
+    }
+
+    .container{
+        flex-direction: column;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        min-height: auto;
+
+        padding: 35px 25px;
+
+        gap: 30px;
+    }
+
+    .content{
+        width: 100%;
+
+        max-width: 100%;
+
+        min-height: auto;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .content h1{
+        font-size: 4rem;
+
+        line-height: 65px;
+    }
+
+    .cargo{
+        width: 100%;
+
+        font-size: 1.05rem;
+
+        text-align: center;
+    }
+
+    nav{
+        justify-content: center;
+    }
+
+    .image-area{
+        width: 100%;
+
+        max-width: 340px;
+
+        height: 420px;
+    }
+
+    footer{
+        position: relative;
+
+        width: 100%;
+
+        left: 0;
+        bottom: 0;
+
+        margin-top: 25px;
+
+        text-align: center;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ========================= */
+/* CELULARES */
+/* ========================= */
+
+@media(max-width: 768px){
+
+    body{
+        padding: 15px;
+    }
+
+    .container{
+        padding: 25px 18px;
+
+        border-radius: 22px;
+
+        gap: 25px;
+    }
+
+    .content{
+        gap: 22px;
+    }
+
+    .content h1{
+        font-size: 3rem;
+
+        line-height: 50px;
+    }
+
+    .cargo{
+        font-size: 0.95rem;
+
+        line-height: 1.7;
+
+        padding: 16px;
+    }
+
+    nav{
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 16px;
+    }
+
+    nav a{
+        width: 100%;
+
+        text-align: center;
+
+        font-size: 1.25rem;
+    }
+
+    .image-area{
+        width: 100%;
+
+        max-width: 280px;
+
+        height: 340px;
+    }
+
+    footer p{
+        font-size: 1rem;
+    }
+
+    footer strong{
+        font-size: 1rem;
+    }
+
+    footer button{
+        width: 160px;
+    }
+}
+
+/* ========================= */
+/* CELULARES PEQUENOS */
+/* ========================= */
+
+@media(max-width: 480px){
+
+    .container{
+        padding: 20px 14px;
+    }
+
+    .content h1{
+        font-size: 2.4rem;
+
+        line-height: 40px;
+    }
+
+    .cargo{
+        font-size: 0.88rem;
+
+        padding: 14px 12px;
+    }
+
+    nav a{
+        font-size: 1.1rem;
+    }
+
+    .image-area{
+        max-width: 240px;
+
+        height: 300px;
+    }
+
+    footer strong{
+        font-size: 0.9rem;
+    }
+
+    footer button{
+        width: 140px;
+    }
+
+    .bg-circle{
+        opacity: 0.2;
+    }
+
+    .one{
+        width: 220px;
+        height: 220px;
+    }
+
+    .two{
+        width: 180px;
+        height: 180px;
+    }
+}
